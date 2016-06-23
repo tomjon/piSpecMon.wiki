@@ -1,5 +1,7 @@
 Welcome to the piSpecMon software wiki!
 
+![conceptual diagram](https://raw.githubusercontent.com/jennyb/piSpecMon/tomjon4/doc/psm.png)
+
 The software falls broadly into the following components:
 
 * Hamlib
