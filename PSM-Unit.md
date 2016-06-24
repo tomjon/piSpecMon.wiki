@@ -1,0 +1,1 @@
+This is the physical box containing a Raspberry Pi, radio rig (AOR AR8200) and supporting hardware.
