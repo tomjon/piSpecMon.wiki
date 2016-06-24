@@ -1,0 +1,1 @@
+The Raspberry Pi 3 controls the [[Rig]] to collect spectrum data which is stored locally. It shares collected data via a web API provided by a [[Flask Server]].
