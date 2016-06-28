@@ -11,7 +11,7 @@ The project consists of the following main components:
 * [[Apache2]] - web server software on the Pi
 * [[Elasticsearch]] - data store software on the Pi
 
-Also the software components contained in this github repository:
+The software components contained in this github repository:
 
-* [[Worker]] - uses Hamlib to communicate with the rig and perform spectrum sweeps, storing data in Elasticsearch
+* [[Worker]] - uses [[Hamlib]] to communicate with the rig and perform spectrum sweeps, storing data in Elasticsearch
 * [[Flask Server]] - provides a web API for controlling the worker and storing data
