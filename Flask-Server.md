@@ -1,6 +1,6 @@
-The Flask Server runs under Apache 2 to serve the [[Web API]].
+The Flask Server runs under Apache2 to serve the [[Web API]].
 
-To install on the Raspberry Pi, first install [[Apache 2]], then:
+To install on the Raspberry Pi, first install [[Apache2]], then:
 
 * `sudo cp bin/psm.conf /etc/apache2/sites-available`
 * `sudo a2dissite 000-default`
