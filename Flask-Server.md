@@ -9,4 +9,4 @@ To install on the Raspberry Pi, first install [[Apache2]], then:
 
 It is possible for data corruption to occur on the Pi's SD card resulting in unimportable Python modules (corrupted .pyc files). To fix:
 
-``sudo find /usr -name '*.pyc' -delete``
+    sudo find /usr -name '*.pyc' -delete
