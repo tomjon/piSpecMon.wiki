@@ -5,7 +5,7 @@ To install on a fresh Pi:
     sudo apt-get install python-dev autoconf libtool swig texinfo
     git clone https://github.com/N0NB/hamlib
     cd hamlib
-    git apply hamlib-python-bindings.patch
+    git apply ../hamlib-python-bindings.patch
     cd ..
     mkdir hamlib-build; cd hamlib-build
     sh ../hamlib/autogen.sh CFLAGS="-g -O0" --with-python-binding --without-cxx-binding
