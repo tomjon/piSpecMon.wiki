@@ -8,6 +8,6 @@ The worker is installed as a systemd service:
 
 To start/stop service:
 
-* `sudo systemctl start psm.sorker.service`
+* `sudo systemctl start psm.worker.service`
 * `sudo systemctl stop psm.worker.service`
 * `sudo systemctl restart psm.worker.service`
