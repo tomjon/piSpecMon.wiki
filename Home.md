@@ -1,6 +1,6 @@
 PiSpecMon - Raspberry Pi Spectrum Monitor
 
-![conceptual diagram](https://raw.githubusercontent.com/jennyb/piSpecMon/tomjon4/doc/psm.png)
+![conceptual diagram](https://raw.githubusercontent.com/jennyb/piSpecMon/master/doc/psm.png)
 
 The project consists of the following main components:
 
