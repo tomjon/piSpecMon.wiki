@@ -8,7 +8,7 @@ To install on a fresh Pi:
 * Install Java 8: `sudo apt-get install openjdk-8-jre`
 * Download the Elasticsearch 2.1.0 [tarball](https://download.elasticsearch.org/elasticsearch/release/org/elasticsearch/distribution/tar/elasticsearch/2.1.0/elasticsearch-2.1.0.tar.gz)
 * Untar the tarball: `tar xvfz elasticsearch-2.1.0.tar.gz`
-* For systemd, create symbolic link in ~ses: `ln -s elasticsearch-2.1.0.tgz elasticsearch`
+* For systemd, create symbolic link in ~ses: `ln -s elasticsearch-2.1.0 elasticsearch`
 * Install delete-by-query plugin in ~ses: `elasticsearch/bin/plugin install delete-by-query`
 * Copy systemd service definition: `sudo cp psm.elasticsearch.service /lib/systemd/system`
 * Reload daemons: `sudo systemctl daemon-reload`
