@@ -4,4 +4,4 @@ If Python (2.7) is not installed:
 
 Python modules:
 
-    sudo pip install flask requests
+    sudo pip install flask
