@@ -16,3 +16,8 @@ It is possible for data corruption to occur on the Pi's SD card resulting in uni
 To create the first admin user(s):
 
     spectrum $ python users.py <username> <password>
+
+## Build tools
+
+    sudo apt-get install npm
+    sudo npm install -g typescript
