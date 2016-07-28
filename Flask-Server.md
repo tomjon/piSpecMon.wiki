@@ -2,6 +2,7 @@ The Flask Server runs under Apache2 to serve the [[Web API]].
 
 To install on the Raspberry Pi, first install [[Apache2]], then:
 
+    sudo pip install flask flask-login
     sudo apt-get install libapache2-mod-wsgi
     sudo cp bin/psm.conf /etc/apache2/sites-available
     sudo a2dissite 000-default
