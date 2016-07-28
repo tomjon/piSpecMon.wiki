@@ -21,3 +21,4 @@ To create the first admin user(s):
 
     sudo apt-get install npm
     sudo npm install -g typescript
+    sudo ln -s /usr/bin/nodejs /usr/bin/node
