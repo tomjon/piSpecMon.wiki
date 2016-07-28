@@ -19,6 +19,6 @@ To create the first admin user(s):
 
 ## Build tools
 
-    sudo apt-get install npm
-    sudo npm install -g typescript
-    sudo ln -s /usr/bin/nodejs /usr/bin/node
+    curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+    sudo apt-get install nodejs
+    static $ npm run tsc
