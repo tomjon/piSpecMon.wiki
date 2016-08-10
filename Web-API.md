@@ -1,4 +1,4 @@
-The Web API, which is provided by the [Flask Server] and used by the UI, consists of the following calls:
+The Web API, which is provided by the [[Flask Server]] and used by the UI, consists of the following calls:
 
 ## GET /caps
 
