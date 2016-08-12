@@ -6,3 +6,4 @@ The following components need to be installed on a 'fresh' [[Raspberry Pi]] (i.e
 * [[Worker]]
 * [[Apache2]]
 * [[Flask Server]]
+* [[USB Audio Device]]
