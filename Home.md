@@ -16,5 +16,6 @@ The software components contained in this github repository:
 
 * [[Worker]] - uses [[Hamlib]] to communicate with the rig and perform spectrum sweeps, storing data in Elasticsearch
 * [[Flask Server]] - provides a web API for controlling the worker and storing data
+* [[Audio samples]]
 
 The software and dependencies are distributed via a disk image, but in the absence of an image, some components need specific installation on a 'fresh' Raspberry Pi - see [[Fresh Installation]].
