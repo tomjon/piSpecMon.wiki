@@ -1,3 +1,8 @@
-Installation (creates /dev/dsp1):
+Create /dev/dsp1 on startup (needs automating):
 
-    sudo modprobe snd_pcm_oss
+    sudo mod probe snd_pcm_oss
+
+Fresh installation of audio packages:
+
+    sudo pip install pydub
+    sudo apt-get install libav-tools
