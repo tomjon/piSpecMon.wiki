@@ -9,8 +9,3 @@ Fresh installation: (see [here](http://www.monkeyboard.org/tutorials/78-interfac
     cd ../app/
     make
     sudo ./testdab
-
-Then (adapted from [here](https://github.com/madpilot/keystonepy)):
-
-    $ git clone https://github.com/madpilot/keystonepy.git
-    keystonepy $ sudo python setup.py install
