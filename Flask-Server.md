@@ -21,4 +21,5 @@ To create the first admin user(s):
 
     curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
     sudo apt-get install nodejs
+    npm install tic
     static $ npm run tsc
