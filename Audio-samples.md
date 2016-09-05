@@ -1,6 +1,6 @@
 Create /dev/dsp1 on startup (needs automating):
 
-    sudo mod probe snd_pcm_oss
+    sudo modprobe snd_pcm_oss
 
 Fresh installation of audio packages:
 
