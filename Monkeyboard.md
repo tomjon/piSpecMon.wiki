@@ -6,6 +6,4 @@ Fresh installation: (see [here](http://www.monkeyboard.org/tutorials/78-interfac
     tar -xvzpf raspberrypi_keystone.tgz keystonecomm/
     cd keystonecomm/KeyStoneCOMM/
     sudo make install
-    cd ../app/
-    make
-    sudo ./testdab
+    
