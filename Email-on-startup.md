@@ -1,6 +1,6 @@
 Fresh install:
 
-    sudo apt-get install smtp
+    sudo apt-get install smtp mailutils
 
 To install and start systemd startup script:
 
