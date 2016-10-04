@@ -1,0 +1,10 @@
+Fresh install:
+
+    sudo apt-get install smtp
+
+To install and start systemd startup script:
+
+    sudo cp psm.email.service /lib/systemd/system
+    sudo systemctl daemon-reload
+    sudo systemctl enable psm.email.service
+    sudo systemctl start psm.email.service
