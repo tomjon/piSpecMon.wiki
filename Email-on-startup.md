@@ -1,6 +1,8 @@
 Fresh install:
 
     sudo apt-get install smtp mailutils
+    sudo mkdir /var/mail/ses
+    sudo chown ses: /var/mail/ses
 
 To install and start systemd startup script:
 
