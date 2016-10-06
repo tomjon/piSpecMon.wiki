@@ -1,9 +1,9 @@
 Fresh install:
 
-    sudo apt-get install smtp mailutils
-    sudo mkdir /var/mail/ses
-    sudo chown ses: /var/mail/ses
-    sudo cp bin/ssmtp.conf /etc/ssmpt
+    sudo apt-get install exim4-config mutt
+    sudo dpkg-reconfigure exim4-config
+
+The latter will ask configuration questions - mostly the answers are the defaults - first question middle answer, and the hostname should be ofcom.net (not PSMxx).
 
 To install and start systemd startup script:
 
