@@ -12,3 +12,7 @@ To install on a fresh Pi:
     make
     sudo make install
     sudo ldconfig
+
+Generate patch:
+
+    hamlib> git diff origin/master tjwinch > ../piSpecMon/psm.patch
