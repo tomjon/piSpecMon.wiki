@@ -15,4 +15,4 @@ To install on a fresh Pi:
 
 Generate patch:
 
-    hamlib> git diff origin/master tjwinch > ../piSpecMon/psm.patch
+    hamlib$ git diff origin/master tjwinch > ../piSpecMon/psm.patch
