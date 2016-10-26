@@ -2,4 +2,4 @@ Users view data, set frequencies and set up the [[Rig]] using a web browser to m
 
 The software is being developed on a Mac and thus Safari is the development target.
 
-In production the target will be (?) Internet Explorer.
+In production the target will be Chrome.
