@@ -1,3 +1,5 @@
+* **elasticsearch is no longer used** *
+
 Elasticsearch is used as a NoSQL data store on the Raspberry Pi to store and query spectrum data and software settings. (See <https://www.elastic.co/guide/index.html>) The current version being used is 2.1.0
 
 Before installing the required version, any old versions should be removed first. Also, this version required Java 8.
