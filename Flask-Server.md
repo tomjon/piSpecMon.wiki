@@ -4,9 +4,9 @@ To install on the Raspberry Pi, first install [[Apache2]], then:
 
     sudo pip install flask flask-login
     sudo apt-get install libapache2-mod-wsgi
-    sudo cp bin/psm.conf /etc/apache2/sites-available
+    sudo cp bin/psm.server.conf /etc/apache2/sites-available
     sudo a2dissite 000-default
-    sudo a2ensite psm
+    sudo a2ensite psm.server
     sudo service apache2 restart
 
 It is possible for data corruption to occur on the Pi's SD card resulting in unimportable Python modules (corrupted .pyc files). To fix:
