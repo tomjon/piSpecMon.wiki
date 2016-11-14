@@ -1,6 +1,6 @@
 Fresh install:
 
-    sudo apt-get install ssmtp mailutils
+    sudo apt-get install ssmtp mailutils bsd-mailx
     sudo cp bin/ssmtp.conf /etc/ssmtp
 
 To install and start systemd startup script:
