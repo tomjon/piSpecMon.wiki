@@ -2,7 +2,7 @@ The Hamlib C library, with Python bindings, is used to communicate via the Pi's 
 
 To install on a fresh Pi:
 
-    sudo apt-get install python-dev autoconf libtool swig texinfo
+    sudo apt-get install python-dev autoconf automake libtool swig texinfo
     git clone https://github.com/N0NB/hamlib
     cd hamlib
     git apply ../piSpecMon/psm.patch
